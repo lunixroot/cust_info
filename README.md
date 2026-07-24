@@ -9,10 +9,10 @@ The **Customer Information ETL Pipeline** is a data engineering project designed
 
 ```mermaid
 graph TD
-    A[Raw Customer Data (CSV/JSON)] -->|Ingestion| B[(Bronze: Raw Storage)]
-    B -->|Python/Pandas/SQL| C{Data Transformation}
-    C -->|Deduplication & Standardization| D[(Silver: Cleaned Data)]
-    D -->|Aggregation/Modeling| E[(Gold: Analytics Ready)]
+    A["Raw Customer Data (CSV/JSON)"] -->|"Ingestion"| B[("Bronze: Raw Storage")]
+    B -->|"Python/Pandas/SQL"| C{"Data Transformation"}
+    C -->|"Deduplication & Standardization"| D[("Silver: Cleaned Data")]
+    D -->|"Aggregation/Modeling"| E[("Gold: Analytics Ready")]
     
     style A fill:#f9f,stroke:#333,stroke-width:2px
     style B fill:#cd7f32,stroke:#333,stroke-width:2px,color:#fff
